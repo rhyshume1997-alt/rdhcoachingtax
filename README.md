@@ -1,5 +1,9 @@
 # RDH Tax Dashboard
 
+## Built with Grok
+
+This project was built mostly with [Grok](https://grok.com) by xAI, used for architecture, code generation and iteration, with ChatGPT and Claude used to finish and polish it.
+
 Personal tax dashboard for sole trader self-assessment. Tracks RDH Coaching income and expenses across Monzo, Starling, RBS and Amex with AI-powered categorisation.
 
 ## Deploy to Vercel (15 minutes, free forever)
